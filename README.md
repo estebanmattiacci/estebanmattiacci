@@ -1,6 +1,10 @@
-## Hi there 👋
-
 <!--
+## Hey there, I'm Esteban 
+Currently learning at 42, and doing projects on the side: - Cancha 
+current project at 42: Born2BeRoot 
+Percentage bar languages: C, Python, Typescript etc 
+
+
 **estebanmattiacci/estebanmattiacci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
